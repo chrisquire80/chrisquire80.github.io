@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.palestra.coach",
+      "sha256_cert_fingerprints": [
+        "3B:EE:83:13:53:9D:24:49:CD:2F:5B:5B:9F:0A:6B:0A:37:AF:2B:01:C7:B5:EE:DB:E9:3F:B3:53:7E:4E:34:04"
+      ]
+    }
+  }
+]
