@@ -10,5 +10,17 @@
         "18:D9:0C:F2:BD:F8:C9:EC:B1:BB:9E:AA:49:02:C2:CE:D2:B5:98:68:8B:98:71:FC:D3:A1:6F:E1:23:FF:86:AA"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.pizza.coach",
+      "sha256_cert_fingerprints": [
+        "CA:19:62:DF:A8:50:42:BC:09:05:4E:53:27:EC:E9:03:25:3D:FA:2E:F0:C2:88:91:8F:73:19:11:A6:8E:4A:96"
+      ]
+    }
   }
 ]
